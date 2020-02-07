@@ -10,6 +10,3 @@ Couple years ago my brother introduced me with [weechat](https://weechat.org/), 
 Once I was unable reach out mother's PC remotely, then I was finding a way how to ensure only **ssh** connection without owned public IP. Then I got idea use somehow IRC, and write a script for **weechat** in **python**, which will ensure start of **tmate** session and let me know about it.
 
 Now you can use it also.
-
-* Download latest release here: [https://github.com/reddy75/wrecon/releases](https://github.com/reddy75/wrecon/releases)
-* Bugs or improvement suggestions report here: [https://github.com/reddy75/wrecon-issues/issues](https://github.com/reddy75/wrecon-issues/issues)
