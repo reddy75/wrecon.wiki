@@ -1,6 +1,4 @@
-# Wrecon (Weechat Remote Controll)
-
-## Long story short
+# Long story short
 
 As I am doing maintenance of mother's PC remotely (_she have installed linux_), and doing it over Teamviewer, sometime there is an issue to establish connection with remote PC (_very often I am experiencing timeouts_).
 And finally, when connection is established, then I usually start **terminal** and performing maintenance - updates, upgrades etc.
