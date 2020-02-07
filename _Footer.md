@@ -1,2 +1,2 @@
 * Latest version : [https://github.com/reddy75/wrecon/releases](https://github.com/reddy75/wrecon/releases)* 
-* Bug report/improvement suggestions : [https://github.com/reddy75/wrecon-issues/issues](https://github.com/reddy75/wrecon-issues/issues)
+* Bug report / improvement suggestions : [https://github.com/reddy75/wrecon-issues/issues](https://github.com/reddy75/wrecon-issues/issues)
