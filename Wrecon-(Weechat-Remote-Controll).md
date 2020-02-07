@@ -1,0 +1,10 @@
+# Wrecon (Weechat Remote Controll)
+
+## Long story short
+
+As I am doing maintenance of mother's PC remotely (_she have installed linux_), and doing it over Teamviewer, sometime there is an issue to establish connection with remote PC (_very often I am experiencing timeouts_).
+And finally, when connection is established, then I usually start **terminal** and performing maintenance - updates, upgrades etc.
+
+Couple years ago my brother introduced me with [weechat](https://weechat.org/). Later with [tmate](https://tmate.io/) also. Both applications are part of packages in most of linux distributions, and also you can install it on Android in [termux](https://termux.com/) also (_this possibility I found later_).
+
+Once I was unable reach out mother's PC remotely, then I was finding a way how to ensure only **ssh** connection without owned public IP. Then I got idea use IRC, and write a script for **weechat** in **python**, which will ensure start of **tmate** session and let me know about started session.
