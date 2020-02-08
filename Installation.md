@@ -27,7 +27,7 @@ or
 
     gpg --verify wrecon.py.asc wrecon.py
 
-When you see last line '`CODE WAS SIGNED BY AUTHOR`', then you can copy script into your _weechat_ (_default directory of weechat is_ `${HOME}/.weechat/` _- this may be different based on your setup of system_)
+When you see last line like '`gpg: Good signature from "Radek Valášek <radek.valasek.75@gmail.com>"...`', then you can copy script into your _weechat_ (_default directory of weechat is_ `${HOME}/.weechat/` _- this may be different based on your setup of system_)
 
     cp wrecon.py ${HOME}/.weechat/python/
 
