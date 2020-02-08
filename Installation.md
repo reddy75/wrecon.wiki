@@ -1,39 +1,39 @@
 # Download
 
-Download latest released version of script from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version v1.01, archive type `tar.gz`_) into `/tmp` directory,
+Download latest released version of script from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version v1.02, archive type `tar.gz`_) into `/tmp` directory,
 
     cd /tmp
-    wget https://github.com/reddy75/wrecon/archive/v1.01.tar.gz
+    wget https://github.com/reddy75/wrecon/archive/v1.02.tar.gz
 
 
 # Extract
 
 Extract archive by command
 
-    tar -xvf v1.01.tar.gz
+    tar -xvf v1.02.tar.gz
 
 and output will be similar like
 
-    wrecon-1.01/
-    wrecon-1.01/README.txt
-    wrecon-1.01/gpl-3.0.txt
-    wrecon-1.01/wrecon.py
-    wrecon-1.01/wrecon.py.asc
+    wrecon-1.02/
+    wrecon-1.02/README.txt
+    wrecon-1.02/gpl-3.0.txt
+    wrecon-1.02/wrecon.py
+    wrecon-1.02/wrecon.py.sig
 
-Then go into `wrecon-1.01` directory,
+Then go into `wrecon-1.02` directory,
 
-    cd wrecon-1.01/
+    cd wrecon-1.02/
 
 
 # Verify code
 
 To verify the script code is signed by author (using by [gpg](https://www.gnupg.org/gph/en/manual/x135.html)), you ensure by command(s)
 
-    gpg --verify wrecon.py.asc
+    gpg --verify wrecon.py.sig
 
 or
 
-    gpg --verify wrecon.py.asc wrecon.py
+    gpg --verify wrecon.py.sig wrecon.py
 
 When you see last line like '`gpg: Good signature from "Radek Valášek <radek.valasek.75@gmail.com>"...`', then script is prepared for copy into your _weechat_.
 
