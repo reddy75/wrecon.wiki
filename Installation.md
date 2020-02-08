@@ -40,7 +40,7 @@ When you see last line like '`gpg: Good signature from "Radek Valášek <radek.v
 
 # Copy script into weechat
 
-The _weechat_ is usually installed in default directory `${HOME}/.weechat/`. This may be different based on your setup of system, or installation of _weechat_. You need copy script into python subdirectory of _weechat_, usually by command
+Configuration for user of _weechat_ is usually located in default directory `${HOME}/.weechat/`. This may be different based on your setup of system, or installation of _weechat_. You need copy script into python subdirectory of _weechat_, usually by command
 
     cp wrecon.py ${HOME}/.weechat/python/
 
