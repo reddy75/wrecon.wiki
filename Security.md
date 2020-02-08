@@ -6,6 +6,6 @@
 
 # Security features
 
-* Communication on an IRC #Channel is encrypted by _ircrypt_
+* Communication on an IRC #Channel is encrypted by _ircrypt_ (_aes256_)
 * Communication between BOTs (_local and remote PC_) is encrypted by itself also
 * BOTs are communicating only over an IRC #Channel you register with _wrecon_
