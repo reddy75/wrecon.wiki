@@ -11,4 +11,4 @@ Once I was unable reach out mother's PC remotely, then I was finding a way how t
 
 By this way I want to big thank you for my brother for his ideas, suggestions and help.
 
-Now you have possibility use it also.
+Now you have possibility use the script also.
