@@ -23,6 +23,10 @@ to verify the script code is signed by author (using by [gpg](https://www.gnupg.
 
     gpg --verify wrecon.py.asc
 
+or
+
+    gpg --verify wrecon.py.asc wrecon.py
+
 When you see last line '`CODE WAS SIGNED BY AUTHOR`', then you can copy script into your _weechat_ (_default directory of weechat is_ `${HOME}/.weechat/` _- this may be different based on your setup of system_)
 
     cp wrecon.py ${HOME}/.weechat/python/
