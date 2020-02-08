@@ -1,5 +1,5 @@
 * [Latest version](https://github.com/reddy75/wrecon/releases)
-* [Bug reports / improvement suggestions](https://github.com/reddy75/wrecon-issues/issues)
+* [Bug reports / improvement suggestions](https://github.com/reddy75/wrecon/issues)
 
 [home](https://github.com/reddy75/wrecon/wiki) - 
 [commands](https://github.com/reddy75/wrecon/wiki/Commands) - 
