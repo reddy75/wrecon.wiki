@@ -38,7 +38,7 @@ or
 When you see last line like '`gpg: Good signature from "Radek Valášek <radek.valasek.75@gmail.com>"...`', then script is prepared for copy into your _weechat_.
 
 
-# Copy of script
+# Copy script to weechat
 
 For _weechat_ is usually default directory `${HOME}/.weechat/`. This may be different based on your setup of system, or installation of _weechat_. You need copy script into python subdirectory of _weechat_, usually by command
 
