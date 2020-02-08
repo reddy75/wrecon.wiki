@@ -13,8 +13,7 @@ output will be similar like
     wrecon-1.01/README.txt
     wrecon-1.01/gpl-3.0.txt
     wrecon-1.01/wrecon.py
-    wrecon-1.01/wrecon.py.sig
-    wrecon-1.01/wrecon.py.sig.asc
+    wrecon-1.01/wrecon.py.asc
 
 and go into `wrecon-1.01` directory,
 
@@ -22,7 +21,7 @@ and go into `wrecon-1.01` directory,
 
 to verify the script code is signed by author (using by [gpg](https://www.gnupg.org/gph/en/manual/x135.html)),
 
-    gpg --verify wrecon.py.sig wrecon.py && echo "CODE WAS SIGNED BY AUTHOR" || echo "!!! THIS CODE WAS NOT SIGNED BY AUTHOR !!!"
+    gpg --verify wrecon.py.asc wrecon.py && echo "CODE WAS SIGNED BY AUTHOR" || echo "!!! THIS CODE WAS NOT SIGNED BY AUTHOR !!!"
 
 When you see last line '`CODE WAS SIGNED BY AUTHOR`', then you can copy script into your _weechat_ (_default directory of weechat is_ `${HOME}/.weechat/` _- this may be different based on your setup of system_)
 
