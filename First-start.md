@@ -13,7 +13,7 @@ If the script is not started automatically, then load script by command
 
     /script load wrecon.py
 
-How to ensure script will be loaded automatically, see the [installation](https://github.com/reddy75/wrecon/wiki/Installation), last section **Autoload of script**.
+How to ensure script will be loaded automatically, see the [installation](https://github.com/reddy75/wrecon/wiki/Installation#autoload-of-script), last section **Autoload of script**.
 
 When it is first time you start the script, then it will generate automatically **BOT ID**, **BOT KEY** and **BOT NAME**. This information you can display by command
 
