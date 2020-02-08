@@ -9,4 +9,6 @@ Couple years ago my brother introduced me with [weechat](https://weechat.org/) (
 
 Once I was unable reach out mother's PC remotely, then I was finding a way how to ensure only **ssh** connection without owned public IP. Then I got idea to use somehow an IRC #Channel with encrypted communication by using a script, which will ensure start of **tmate** session on remote PC, and let me know about it. Then I started write a script in [python](https://www.python.org/) for [weechat](https://weechat.org/)...
 
+By this way I want to big thank you for my brother for his ideas, suggestions and help.
+
 Now you have possibility use it also.
