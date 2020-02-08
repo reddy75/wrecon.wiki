@@ -1,11 +1,11 @@
 Download latest released version of script from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version 1.01, archive type `tar.gz`_) into `/tmp` directory,
 
     cd /tmp
-    wget https://github.com/reddy75/wrecon/archive/1.01.tar.gz
+    wget https://github.com/reddy75/wrecon/archive/v1.01.tar.gz
 
 then extract archive
 
-    tar -xvf 1.01.tar.gz
+    tar -xvf v1.01.tar.gz
 
 output will be similar like
 
