@@ -32,6 +32,8 @@ When you see last line '`CODE WAS SIGNED BY AUTHOR`', then you can copy script i
 
     cp wrecon.py ${HOME}/.weechat/python/
 
-If copy was successful then all is prepared. You can also ensure script can be loaded automatically when _weechat_ is started, then follow last step (making a link for autoload)
+If copy was successful then all is prepared.
+
+You can also ensure script can be loaded automatically when _weechat_ is started, then follow last step (making a link for autoload)
 
     ln -s ${HOME}/.weechat/python/wrecon.py ${HOME}/.weechat/python/autoload/wrecon.py
