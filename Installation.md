@@ -1,16 +1,23 @@
 # Download
 
-Download latest released version of script from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version v1.02, archive type `tar.gz`_) into `/tmp` directory,
+Download latest released version of script, check it from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version v1.02, archive type `tar.gz`_) into `/tmp` directory,
 
     cd /tmp
-    wget https://github.com/reddy75/wrecon/archive/v1.02.tar.gz
+    BASE_URL=https://github.com/reddy75/wrecon/archive
+    API_URL=https://api.github.com/repos/reddy75/wrecon/releases/latest
+    LATEST_VERSION=$(curl --silent "${API_URL}" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+    ARCHIVE_FILE=${LATEST_VERSION}.tar.gz
+    WRECON_DIR="wrecon-"$(echo ${LATEST_VERSION} | cut -d 'v' -f 2-)
+    DOWNLOAD_URL=${BASE_URL}/${ARCHIVE_FILE}; echo "SCRIPT DOWNLOAD FROM : ${DOWNLOAD_URL}"
+    wget ${DOWNLOAD_URL}
+   
 
 
 # Extract
 
 Extract archive by command
 
-    tar -xvf v1.02.tar.gz
+    tar -xvf ${ARCHIVE_FILE}
 
 and output will be similar like
 
@@ -22,7 +29,7 @@ and output will be similar like
 
 Then go into `wrecon-1.02` directory,
 
-    cd wrecon-1.02/
+    cd ${WRECON_DIR}/
 
 
 # Verify code
