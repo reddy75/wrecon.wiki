@@ -60,7 +60,7 @@ and result will be like following example
     20:30:21  [wrecon] | CHANNEL ENCRYPTION KEY : yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0
 
 
-# Remote PC registration and grant
+# Remote PC registration and GRANT of BOT of local PC
 
 On remote PC should be performed same procedure for IRC #Channel registration (channel `#handyman` on IRC server `efnet`) like on local PC. When all is done, verification (`/wrecon me`) can be similar like
 
