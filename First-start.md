@@ -93,6 +93,6 @@ Output can be similar
 
 
 
-# Local PC registration of remote PC (BOT)
+# Add remote PC (BOT) on local PC
 
 TODO
