@@ -7,8 +7,9 @@ Download latest released version of script in terminal into `/tmp` directory. Yo
 For example, the latest version is _`v1.02`_, and we want archive type _`tar.gz`_
 
     cd /tmp
-    BASE_URL=https://github.com/reddy75/wrecon/archive
-    API_URL=https://api.github.com/repos/reddy75/wrecon/releases/latest
+    BASE_NAME=reddy75/wrecon
+    BASE_URL=https://github.com/${BASE_NAME}/archive
+    API_URL=https://api.github.com/repos/${BASE_NAME}/releases/latest
     LATEST_VERSION=$(curl --silent "${API_URL}" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
     ARCHIVE_FILE=${LATEST_VERSION}.tar.gz
     WRECON_DIR="wrecon-"$(echo ${LATEST_VERSION} | cut -d 'v' -f 2-)
