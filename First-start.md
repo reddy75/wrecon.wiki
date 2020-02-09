@@ -76,7 +76,7 @@ On remote PC should be performed same procedure for IRC #Channel registration (c
     13:25:18  [wrecon] | CHANNEL KEY            : NH03zoYbCkOfmHc
     13:25:18  [wrecon] | CHANNEL ENCRYPTION KEY : yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0
 
-To ensure we can 'controll' remote PC, then on remote PC we will add _BOT ID_ from local PC into GRANTed BOTs. Due to security reasons this command can be performed on remote PC locally only. So you need physical access, and or someone who will help ensure to perform it there, and also should know your BOT ID of your local PC.
+To ensure we can 'controll' remote PC from local PC, then on remote PC we will add _BOT ID_ from local PC into GRANTed BOTs. Due to security reasons this command can be performed on remote PC locally only. So you need physical access, and or someone who will help ensure to perform it there, and also should know your BOT ID of your local PC.
 
 Lets perform GRANT command on remote PC
 
