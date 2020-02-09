@@ -1,6 +1,6 @@
 # Download
 
-Following commands are performed in BASH.
+Following commands are performed in [BASH](https://www.gnu.org/software/bash/).
 
 Download latest released version of script in terminal into `/tmp` directory. You can check it from `https://api.github.com/repos/reddy75/wrecon/releases/latest`.
 
