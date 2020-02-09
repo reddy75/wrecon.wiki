@@ -2,7 +2,7 @@
 
 Following commands are performed in [BASH](https://www.gnu.org/software/bash/).
 
-Download latest released version of script in terminal into `/tmp` directory. You can check it from `[https://github.com/reddy75/wrecon/releases](https://github.com/reddy75/wrecon/releases)`.
+Download latest released version of script in terminal into `/tmp` directory. You can check it from [https://github.com/reddy75/wrecon/releases](https://github.com/reddy75/wrecon/releases).
 
 For example, the latest version is _`v1.02`_, and we want archive type _`tar.gz`_
 
