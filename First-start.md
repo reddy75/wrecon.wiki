@@ -99,7 +99,7 @@ On local PC we should know _BOT ID_ and _BOT KEY_ of remote PC. **Ensure this in
 
 We can ADD BOT of remote PC on local PC by command
 
-    /wrecon add NR6YF7xT80HTdole KgYhlg3uazHl7V9YVhFHeRCrZwHc1V2i8xlpX7KqMiKRPhmEoA9vQcK_IPlRLEM Jonh's - brothers PC
+    /wrecon add NR6YF7xT80HTdole KgYhlg3uazHl7V9YVhFHeRCrZwHc1V2i8xlpX7KqMiKRPhmEoA9vQcK_IPlRLEM Jonh's PC in Nevada
 
 All is done and we can verify ADDed BOT of remote PC by command
 
