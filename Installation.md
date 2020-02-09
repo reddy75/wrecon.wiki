@@ -12,7 +12,7 @@ For example, the latest version is _`v1.02`_, and we want archive type _`tar.gz`
     API_URL=https://api.github.com/repos/${BASE_NAME}/releases/latest
     LATEST_VERSION=$(curl --silent "${API_URL}" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
     ARCHIVE_FILE=${LATEST_VERSION}.tar.gz
-    WRECON_DIR="wrecon-"$(echo ${LATEST_VERSION} | cut -d 'v' -f 2-)
+    WRECON_DIR="wrecon-${LATEST_VERSION#*v}"
     DOWNLOAD_URL=${BASE_URL}/${ARCHIVE_FILE}; echo "SCRIPT DOWNLOAD FROM : ${DOWNLOAD_URL}"
     wget ${DOWNLOAD_URL}
    
