@@ -61,4 +61,38 @@ and result will be like following example
 
 
 # Remote PC registration and grant
+
+On remote PC should be performed same procedure for IRC #Channel registration (channel `#handyman` on IRC server `efnet`) like on local PC. When all is done, verification (`/wrecon me`) can be similar like
+
+    13:25:18  [wrecon] | --- INFO (john NR6YF7xT80HTdole) ---
+    13:25:18  [wrecon] | Bot Name  : john
+    13:25:18  [wrecon] | Bot ID    : NR6YF7xT80HTdole
+    13:25:18  [wrecon] | Bot KEY   : KgYhlg3uazHl7V9YVhFHeRCrZwHc1V2i8xlpX7KqMiKRPhmEoA9vQcK_IPlRLEM
+    13:25:18  [wrecon] | VERSION   : 1.02
+    13:25:18  [wrecon] | TIMESTAMP : 20200208182816CET
+    13:25:18  [wrecon] | --- REGISTERED SERVER and CHANNEL ---
+    13:25:18  [wrecon] | SERVER                 : efnet
+    13:25:18  [wrecon] | CHANNEL                : #handyman
+    13:25:18  [wrecon] | CHANNEL KEY            : NH03zoYbCkOfmHc
+    13:25:18  [wrecon] | CHANNEL ENCRYPTION KEY : yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0
+
+To ensure we can 'controll' remote PC, then on remote PC we will add _BOT ID_ from local PC into GRANTed BOTs. Due to security reasons this command can be performed on remote PC locally only. So you need physical access, and or someone who will help ensure to perform it there, and also should know your BOT ID of your local PC.
+
+Lets perform GRANT command on remote PC
+
+    /wrecon grant LrbOGJYSWt4qGT7k Brad maintainer
+
+We are done now. Then we can verify all GRANTed BOTs on remote PC by command
+
+    /wrecon list granted
+
+Output can be similar
+
+    13:27:24 [wrecon] | --- LIST INFO GRANTED BOTS (john NR6YF7xT80HTdole) ---
+    13:27:24 [wrecon] | LrbOGJYSWt4qGT7k - Brad maintainer
+
+
+
+# Local PC registration of remote PC (BOT)
+
 TODO
