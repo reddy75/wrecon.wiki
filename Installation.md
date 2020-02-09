@@ -1,6 +1,6 @@
 # Download
 
-Download latest released version of script, check it from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version v1.02, archive type `tar.gz`_) into `/tmp` directory,
+Download latest released version of script, check it from `https://github.com/reddy75/wrecon/archive/v<version>.<zip|tar.gz>` in terminal (_for example version v1.02, archive type `tar.gz`_) into `/tmp` directory (_following commands are performed in BASH_)
 
     cd /tmp
     BASE_URL=https://github.com/reddy75/wrecon/archive
