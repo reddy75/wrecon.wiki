@@ -93,6 +93,6 @@ Output can be similar
 
 
 
-# Add remote PC (BOT) on local PC for controlling remote PC
+# Local PC adding remote PC (BOT) for controlling of remote PC
 
 TODO
