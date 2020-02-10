@@ -1,8 +1,8 @@
-## Weechat Remote Controll (WRECON) commands and options:
+## Weechat Remote Control (WRECON) commands and options:
     
 ### --- ADD <botid> <botkey> [a note]
-Add remote bot for your controll. By command ADVERTISE you will know botid, but the botkey you need receive by safe way.
-Oposit of command ADD is command DEL.
+Add remote bot for your control. By command ADVERTISE you will know botid, but the botkey you need receive by safe way.
+Opposite of command ADD is command DEL.
 
     /wrecon ADD jgex64T7p7W8K8Eh WtXWfsyQEy8BkbuyCh8Eyp2eRjcjApsKs3yQYa5nrz91YEHyfz0phgXRshC7CnwG
     /wrecon ADD RCeKqWVbIUXNIP9E GAd5IJ6i25LRZVRXks4B0tEn3UnRA77LMeg80r1P9PcE7V0okuneyoUT7Yt3YAN9 ronnie
@@ -14,13 +14,13 @@ Show your BOT ID in Channel and also other bots will show their IDs
     /wrecon ADVERTISE
     
 ### --- DEL <botid>
-Delete remote bot from your controll.
+Delete remote bot from your control.
 
     /wrecon DEL 1cDKnpGB3tyN2uMd
 
 ### --- G[RANT] <botid> [a note]
 Grant access to your system for remote bot by botid. For update of your note of bot you can do execute GRANT command again.
-Opposit of command GRANT is command REVOKE.
+Opposite of command GRANT is command REVOKE.
 
     /wrecon GRANT I57r6Qba0DCIrIaB
     /wrecon G SINdphEIQ4qILRZO
@@ -33,19 +33,19 @@ Command will show short help of commands (overview). For detailed help use /help
     /wrecon help
     
 ### --- L[IST] <A[DDED]>|<G[RANTED]>
-List of ADDED bots you can controll, or GRANTED bots which can controll your system.
+List of ADDED bots you can control, or GRANTED bots which can control your system.
 
     /wrecon LIST ADDED
     /wrecon L A
 
 ### --- DEL <botid>
-Delete remote bot from your controll.
+Delete remote bot from your control.
 
     /wrecon DEL 1cDKnpGB3tyN2uMd
 
 ### --- G[RANT] <botid> [a note]
 Grant access to your system for remote bot by botid. For update of your note of bot you can do execute GRANT command again.
-Opposit of command GRANT is command REVOKE. 
+Opposite of command GRANT is command REVOKE. 
 
     /wrecon GRANT I57r6Qba0DCIrIaB
     /wrecon G SINdphEIQ4qILRZO
@@ -58,7 +58,7 @@ Command will show short help of commands (overview). For detailed help use /help
     /wrecon help
     
 ### --- L[IST] <A[DDED]>|<G[RANTED]>
-List of ADDED bots you can controll, or GRANTED bots which can controll your system.
+List of ADDED bots you can control, or GRANTED bots which can control your system.
 
     /wrecon LIST ADDED
     /wrecon L A
@@ -74,7 +74,7 @@ Information is displayed only to your buffer and not send to the Channel.
 
 ### --- REGISTER <channel_key> <encrypt_key>
 Register current channel for controlling remote bot's. You have to be actively connected to server and joined in channel you need register.
-Opposit of command REGISTER is command UNREGISTER.
+Opposite of command REGISTER is command UNREGISTER.
 
     /wrecon REG raFQPmFB tSoOxFlpkaoF02dL
     /wrecon REGISTER CPiPZ9TJ N8Ee24wERuG2FuWi
