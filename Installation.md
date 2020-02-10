@@ -37,7 +37,7 @@ Then go into `wrecon-1.02` directory,
     cd ${WRECON_DIR}/
 
 
-# Verify code
+# Verify script code by signature file
 
 To verify the script code is signed by author (using by [gpg](https://www.gnupg.org/gph/en/manual/x135.html)), you ensure by command(s)
 
