@@ -100,5 +100,5 @@ Start remote SSH for your access on remote bot.
 ### --- UNREG[ISTER]
 Unregister channel of controlling remote bot's.
 
-   /wrecon UNREG
-   /wrecon UNREGISTER
+    /wrecon UNREG
+    /wrecon UNREGISTER
