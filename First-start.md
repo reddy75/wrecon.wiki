@@ -15,7 +15,7 @@ If the script is not started automatically, then load script by command
 
 How to ensure script will be loaded automatically, see the [installation](https://github.com/reddy75/wrecon/wiki/Installation#autoload-of-script), last section **Autoload of script**.
 
-When it is first time you start the script, then it will generate automatically **BOT ID**, **BOT KEY** and **BOT NAME**. This information you can display by command
+When it is first time you start the script, then it will generate automatically **BOT ID**, **BOT KEY** and **BOT NAME**. This informations you can display by command
 
     /wrecon me
 
@@ -31,7 +31,7 @@ and output will be similar like
 
 # Channel registration
 
-Also for first time using _wrecon_ script you do not have registered any _#Channel_ on IRC server. So lets connect to an IRC server and join to a _#Channel_ (_choice a name you want, but verify if the #Channel is not occupied, and or owned by someone_). For example, you will choice a name `#handyman`. Join to the channel
+Also for first time using _wrecon_ script you do not have registered any _#Channel_ on IRC server. So lets connect to an IRC server and join to a _#Channel_ (_choose a name you want, but verify if the #Channel is not occupied, and or owned by someone else_). For example, you will choose a name `#handyman`. Join to the channel
 
     /join #handyman
 
@@ -39,9 +39,9 @@ Now you register your `#handyman` with _wrecon_ by command
 
     /wrecon register NH03zoYbCkOfmHc yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0
 
-where first argument is **CHANNEL KEY** and second one is **CHANNEL ENCRYPTION KEY**. If registration was successful, you have your channel `#handyman` locked by key `NH03zoYbCkOfmHc`, and also encrypted by key `yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0`. The same procedure should be performed on both PCs - on local and on remote - with same parameters.
+where first argument is **CHANNEL KEY** and second one is **CHANNEL ENCRYPTION KEY**. If registration was successful, you have your channel `#handyman` locked by key `NH03zoYbCkOfmHc`, and also encrypted by key `yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0`. The same procedure should be done on both PCs - on local and on remote - with the same parameters.
 
-We can verify our registration again with command
+You can verify your registration again with command
 
     /wrecon me
 
@@ -62,7 +62,7 @@ and result will be like following example
 
 # Remote PC registration and GRANT of BOT of local PC
 
-On remote PC should be performed same procedure for IRC #Channel registration (channel `#handyman` on IRC server `efnet`) like on local PC. When all is done, verification (`/wrecon me`) can be similar like
+On remote PC should be done the same procedure for IRC #Channel registration (channel `#handyman` on IRC server `efnet`) like on local PC. When all is done, verification (`/wrecon me`) can be similar like
 
     13:25:18  [wrecon] | --- INFO (john NR6YF7xT80HTdole) ---
     13:25:18  [wrecon] | Bot Name  : john
@@ -76,7 +76,7 @@ On remote PC should be performed same procedure for IRC #Channel registration (c
     13:25:18  [wrecon] | CHANNEL KEY            : NH03zoYbCkOfmHc
     13:25:18  [wrecon] | CHANNEL ENCRYPTION KEY : yFmWiYuSUqXZ8DEzahxlAg4e7ueqJ6lvyyuxAeAy9VWwxgFvZCGfGZXieDhLpc0
 
-To ensure we can 'controll' remote PC from local PC, then on remote PC we will add _BOT ID_ from local PC into GRANTed BOTs. Due to security reasons this command can be performed on remote PC locally only. So you need physical access, and or someone who will help ensure to perform it there, and also should know your BOT ID of your local PC. **Ensure this information is shared by secure way**.
+To ensure we can 'control' remote PC from local PC, you have to add _BOT ID_ of local PC on remote PC into GRANTed BOTs. Due to security reasons this command can be done on remote PC locally only. You need physical access on it, or someone who will do on remote PC, and also should know your BOT ID of your local PC. **Ensure this information is shared by secure way**.
 
 Lets perform GRANT command on remote PC
 
