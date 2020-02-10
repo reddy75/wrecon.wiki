@@ -1,4 +1,4 @@
-# Wrecon (Weechat Remote Controll)
+# Wrecon (Weechat Remote Control)
 
 ## Long story short
 
