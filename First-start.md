@@ -110,7 +110,7 @@ Output can be similar like
     15:45:02 [wrecon] | NR6YF7xT80HTdole - Jonh's PC in Nevada
 
 
-# Enable ssh access (tmate session) on remote PC from local PC
+# Enable ssh access over 'tmate' session on remote PC from local PC
 
 When we have all prepared, then we can easily start 'tmate' session on remote PC from local PC by simple command
 
