@@ -92,7 +92,6 @@ Output can be similar
     13:27:24 [wrecon] | LrbOGJYSWt4qGT7k - Brad maintainer
 
 
-
 # Local PC ADD remote PC (BOT)
 
 On local PC we should know _BOT ID_ and _BOT KEY_ of remote PC. **Ensure this information is shared by secure way**.
@@ -106,3 +105,27 @@ All is done, for verification of ADDed BOTs of remote PC on local PC use command
     /wrecon list added
 
 Output can be similar like
+
+    15:45:02 [wrecon] | --- LIST INFO ADDED BOTS (brad LrbOGJYSWt4qGT7k) ---
+    15:45:02 [wrecon] | NR6YF7xT80HTdole - Jonh's PC in Nevada
+
+
+# Enable ssh access (tmate session) on remote PC from local PC
+
+When we have all prepared, then we can easily start 'tmate' session on remote PC from local PC by simple command
+
+    /wrecon ssh NR6YF7xT80HTdole
+
+and when remote PC verified local PC successfully, you will receive message about prepared 'tmate' session, like in example
+
+    15:49:33  [wrecon] | 
+    15:49:33  [wrecon] | --- SSH INFO (DATA) (brad LrbOGJYSWt4qGT7k) ---
+    15:49:33  [wrecon] | >>> START MESSAGE from NR6YF7xT80HTdole : 003-F1O
+    15:49:33  [wrecon] |
+    15:49:33  [wrecon] | https://tmate.io/t/ro-7TfVfeEYeNtCHR6hBPsrNEYeP
+    15:49:33  [wrecon] | https://tmate.io/t/y8PFn6DENHmWmw8tHUCwvFr2e
+    15:49:33  [wrecon] | ssh ro-7TfVfeEYeNtCHR6hBPsrNEYeP@lon1.tmate.io
+    15:49:33  [wrecon] | ssh y8PFn6DENHmWmw8tHUCwvFr2e@lon1.tmate.io
+    15:49:33  [wrecon] | 
+    15:49:33  [wrecon] | END OF MESSAGE from NR6YF7xT80HTdole : 003-F1O <<<
+    15:49:33  [wrecon] |
